@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Video Admin</title>
+<link rel="stylesheet" href="css/reset.css" />
+<link rel="stylesheet" href="css/variables.css" />
+<link rel="stylesheet" href="css/components.css" />
+<link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+<div class="full-page-loader">
+  <span class="spinner spinner--lg"></span>
+  <span>Loading…</span>
+</div>
+<script type="module">
+  import { isAuthenticated } from "./js/utils/session.js";
+  window.location.replace(isAuthenticated() ? "dashboard.html" : "login.html");
+</script>
+</body>
+</html>

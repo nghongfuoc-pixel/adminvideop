@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Register — Video Admin</title>
+<link rel="stylesheet" href="css/reset.css" />
+<link rel="stylesheet" href="css/variables.css" />
+<link rel="stylesheet" href="css/components.css" />
+<link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+<div class="auth-page">
+  <div class="auth-card">
+    <div class="auth-card__brand">
+      <span class="auth-card__brand-mark">V</span>
+      <span class="auth-card__brand-name">Video Admin</span>
+    </div>
+    <h1 class="auth-card__title">Create account</h1>
+    <p class="auth-card__subtitle">Register to access the admin panel</p>
+
+    <div class="auth-alert auth-alert--error" id="register-error" hidden></div>
+
+    <form id="register-form" novalidate>
+      <div class="field">
+        <label class="field__label" for="fullName">Full name</label>
+        <input class="input" type="text" id="fullName" name="fullName" placeholder="Nguyen Van A" autocomplete="name" required />
+      </div>
+      <div class="field">
+        <label class="field__label" for="email">Email</label>
+        <input class="input" type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required />
+      </div>
+      <div class="field">
+        <label class="field__label" for="password">Password</label>
+        <input class="input" type="password" id="password" name="password" placeholder="At least 8 characters" autocomplete="new-password" required />
+      </div>
+      <div class="field">
+        <label class="field__label" for="confirmPassword">Confirm password</label>
+        <input class="input" type="password" id="confirmPassword" name="confirmPassword" placeholder="Re-enter password" autocomplete="new-password" required />
+      </div>
+      <button class="btn btn--primary btn--block" type="submit" id="register-submit">
+        <span id="register-submit-text">Create account</span>
+      </button>
+    </form>
+
+    <p class="auth-card__footer">Already have an account? <a href="login.html">Sign in</a></p>
+  </div>
+</div>
+
+<script src="vendor/sql.js/sql-wasm.js"></script>
+<script type="module" src="js/pages/register.js"></script>
+</body>
+</html>

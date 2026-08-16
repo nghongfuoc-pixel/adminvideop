@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Phân quyền — Video Admin</title>
+<link rel="stylesheet" href="css/reset.css" />
+<link rel="stylesheet" href="css/variables.css" />
+<link rel="stylesheet" href="css/layout.css" />
+<link rel="stylesheet" href="css/components.css" />
+<link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+<div id="app-shell" class="app-shell">
+  <main class="app-main" id="page-content">
+    <div class="page-header">
+      <div>
+        <h2 class="page-header__title">Phân quyền</h2>
+        <p class="page-header__subtitle">Danh sách tài khoản và phân quyền truy cập</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div id="accounts-state"></div>
+
+      <div class="table-wrap" id="accounts-table-wrap" hidden>
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Account</th>
+              <th>Role</th>
+              <th>Status</th>
+              <th>Joined</th>
+            </tr>
+          </thead>
+          <tbody id="accounts-tbody"></tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+</div>
+
+<script src="vendor/sql.js/sql-wasm.js"></script>
+<script type="module" src="js/pages/permissions.js"></script>
+</body>
+</html>

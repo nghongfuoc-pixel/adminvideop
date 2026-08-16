@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Edit Video — Video Admin</title>
+<link rel="stylesheet" href="css/reset.css" />
+<link rel="stylesheet" href="css/variables.css" />
+<link rel="stylesheet" href="css/layout.css" />
+<link rel="stylesheet" href="css/components.css" />
+<link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+<div id="app-shell" class="app-shell">
+  <main class="app-main" id="page-content">
+    <div class="page-header">
+      <div>
+        <h2 class="page-header__title" id="page-title">Add Video</h2>
+        <p class="page-header__subtitle">Fill in the video details below</p>
+      </div>
+    </div>
+
+    <div class="card" style="max-width: 720px;">
+      <div class="card__body">
+        <div id="form-state"><div class="state-block"><span class="spinner spinner--lg"></span><div>Loading…</div></div></div>
+
+        <form id="video-form" hidden novalidate>
+          <div class="thumbnail-preview" id="thumbnail-preview">No thumbnail</div>
+
+          <div class="form-grid">
+            <div class="field field--full">
+              <label class="field__label" for="title">Title *</label>
+              <input class="input" type="text" id="title" name="title" required />
+              <span class="field__error" id="title-error"></span>
+            </div>
+
+            <div class="field field--full">
+              <label class="field__label" for="description">Description</label>
+              <textarea class="textarea" id="description" name="description" rows="3"></textarea>
+            </div>
+
+            <div class="field">
+              <label class="field__label" for="thumbnailUrl">Thumbnail URL</label>
+              <input class="input" type="url" id="thumbnailUrl" name="thumbnailUrl" placeholder="https://…" />
+            </div>
+
+            <div class="field">
+              <label class="field__label" for="videoUrl">Video URL</label>
+              <input class="input" type="url" id="videoUrl" name="videoUrl" placeholder="https://…" />
+            </div>
+
+            <div class="field">
+              <label class="field__label" for="fileSizeBytes">File size (bytes)</label>
+              <input class="input" type="number" min="0" id="fileSizeBytes" name="fileSizeBytes" />
+            </div>
+
+            <div class="field">
+              <label class="field__label" for="durationSeconds">Duration (seconds)</label>
+              <input class="input" type="number" min="0" id="durationSeconds" name="durationSeconds" />
+            </div>
+
+            <div class="field">
+              <label class="field__label" for="categoryId">Category</label>
+              <select class="select" id="categoryId" name="categoryId">
+                <option value="">Uncategorized</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label class="field__label" for="status">Status</label>
+              <select class="select" id="status" name="status">
+                <option value="published">Published</option>
+                <option value="draft">Draft</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label class="field__label" for="views">Views</label>
+              <input class="input" type="number" min="0" id="views" name="views" />
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <a href="videos.html" class="btn btn--secondary">Cancel</a>
+            <button class="btn btn--primary" type="submit" id="save-btn">
+              <span id="save-btn-text">Save</span>
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </main>
+</div>
+
+<script src="vendor/sql.js/sql-wasm.js"></script>
+<script type="module" src="js/pages/video-edit.js"></script>
+</body>
+</html>

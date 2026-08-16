@@ -1,0 +1,29 @@
+Tôi muốn build 1 website admin quản lý video với các trang sau:
+
+Dashboard
+Tổng số video
+Tổng lượt xem
+Dung lượng storage
+Biểu đồ cột: 10 video nhiều lượt xem nhất
+Biểu đồ line: lượt xem theo ngày/tháng
+
+List Video
+Danh sách video gồm: id, title, thumbnail, views, action (Edit, Delete)
+
+Trang Phân quyền
+Danh sách tài khoản và role
+2 quyền: admin và user
+Tài khoản role ADMIN có thể chỉnh sửa role của các tài khoản khác.
+
+Tạo thêm 10 tài khoản USER khác để thay đổi.
+Ví dụ: user1@demo.com user2@demo.com user3@demo.com ...
+
+3 trang login, register, forgot password
+
+Ngôn ngữ lập trình: chỉ sử dụng HTML CSS JavaScript và database SQLite. Không sử dụng backend.
+Giao diện: tông màu sáng, nền trắng (light mode)
+Database users.db quản lý người dùng.
+Database videos.db quản lý video.
+Thêm các database khác như video_categories...
+
+Chi tiết, đọc các file .md trong folder này (00-README.md, 01-ARCHITECTURE.md, 02-DATABASE.md, 03-AUTH.md, 04-PAGES.md, 05-DATA-FLOW.md, 06-VIBE-CODING-PROMPTS.md, 07-IMPLEMENTATION-CHECKLIST.md) để nắm đầy đủ kiến trúc, schema database, flow xác thực, đặc tả từng trang, data flow/CRUD, các prompt mẫu và checklist triển khai trước khi tạo project.

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Login — Video Admin</title>
+<link rel="stylesheet" href="css/reset.css" />
+<link rel="stylesheet" href="css/variables.css" />
+<link rel="stylesheet" href="css/components.css" />
+<link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+<div class="auth-page">
+  <div class="auth-card">
+    <div class="auth-card__brand">
+      <span class="auth-card__brand-mark">V</span>
+      <span class="auth-card__brand-name">Video Admin</span>
+    </div>
+    <h1 class="auth-card__title">Welcome back</h1>
+    <p class="auth-card__subtitle">Sign in to manage your videos</p>
+
+    <div class="auth-alert auth-alert--error" id="login-error" hidden></div>
+
+    <form id="login-form" novalidate>
+      <div class="field">
+        <label class="field__label" for="email">Email</label>
+        <input class="input" type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required />
+        <span class="field__error" id="email-error"></span>
+      </div>
+      <div class="field">
+        <label class="field__label" for="password">Password</label>
+        <input class="input" type="password" id="password" name="password" placeholder="••••••••" autocomplete="current-password" required />
+        <span class="field__error" id="password-error"></span>
+      </div>
+      <div class="field" style="flex-direction: row; align-items: center; justify-content: space-between;">
+        <label class="checkbox-row">
+          <input type="checkbox" id="remember" name="remember" />
+          <span>Remember me</span>
+        </label>
+        <a href="forgot-password.html" style="font-size: var(--font-size-sm); color: var(--color-primary); font-weight: 600;">Forgot password?</a>
+      </div>
+      <button class="btn btn--primary btn--block" type="submit" id="login-submit">
+        <span id="login-submit-text">Sign in</span>
+      </button>
+    </form>
+
+    <p class="auth-card__footer">Don't have an account? <a href="register.html">Register</a></p>
+
+    <div class="auth-demo-hint">
+      Demo admin: <code>admin@video.com</code> / <code>admin123</code><br />
+      Demo user: <code>user1@demo.com</code> / <code>user1234</code>
+    </div>
+  </div>
+</div>
+
+<script src="vendor/sql.js/sql-wasm.js"></script>
+<script type="module" src="js/pages/login.js"></script>
+</body>
+</html>
